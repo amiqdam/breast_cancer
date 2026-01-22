@@ -1,0 +1,10 @@
+name: mlflow-breast-cancer
+
+conda_env: conda.yaml
+
+entry_points:
+  main:
+    parameters:
+      C: {type: float, default: 0.1}
+      max_iter: {type: int, default: 100}
+    command: "python train.py --C {C} --max_iter {max_iter}"

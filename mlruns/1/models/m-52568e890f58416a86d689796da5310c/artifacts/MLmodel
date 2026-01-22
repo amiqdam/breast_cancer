@@ -1,0 +1,22 @@
+artifact_path: /Users/ahmadmiqdam/Desktop/breast_cancer/mlruns/1/models/m-52568e890f58416a86d689796da5310c/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.5
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+mlflow_version: 3.8.1
+model_id: m-52568e890f58416a86d689796da5310c
+model_size_bytes: 937
+model_uuid: m-52568e890f58416a86d689796da5310c
+prompts: null
+run_id: bbbc7f4aca3f4cd482bdaf5a5a9ce75b
+utc_time_created: '2026-01-22 07:44:46.621958'
